@@ -10,5 +10,5 @@ When I'm not writing code, I spend time with my family or on my ham radio ([W3PH
 
 ## Recent GitHub (public) activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1378](https://github.com/vinceliuice/WhiteSur-gtk-theme/issues/1378#issuecomment-6389704209) in [vinceliuice/WhiteSur-gtk-theme](https://github.com/vinceliuice/WhiteSur-gtk-theme)
+1. ℹ️ Labeled issue [#1](https://github.com/KR1TTR/procyon-ft8/issues/1) in [KR1TTR/procyon-ft8](https://github.com/KR1TTR/procyon-ft8)
 <!--END_SECTION:activity-->
