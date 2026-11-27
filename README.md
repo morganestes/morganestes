@@ -10,5 +10,5 @@ When I'm not writing code, I spend time with my family or on my ham radio ([W3PH
 
 ## Recent GitHub (public) activity
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#1](https://github.com/KR1TTR/procyon-ft8/issues/1) in [KR1TTR/procyon-ft8](https://github.com/KR1TTR/procyon-ft8)
+1. 🔒 Closed issue [#39](https://github.com/morganestes/uptime-monitor/issues/39) in [morganestes/uptime-monitor](https://github.com/morganestes/uptime-monitor)
 <!--END_SECTION:activity-->
